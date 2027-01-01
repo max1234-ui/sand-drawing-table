@@ -10,6 +10,51 @@ The pcb is stored in its custom enclosing as such
 
 <img width="656" height="526" alt="image" src="https://github.com/user-attachments/assets/a91fa2e1-2afe-4c41-b54f-2e9a9c7a89af" />
 
+# Sand Drawing Table: Bill of Materials
+
+## Fabricated parts
+
+| Qty | Part | Details | Link | Price |
+|---|---|---|---|---|
+| 1 | PCB | Custom board | [JLCPCB](https://jlcpcb.com/) | See electronics |
+| 1 | Acrylic plate | Ø342 mm, 2 mm thick | [DXF file](acrylic_plate_2mm.DXF) | ~$15.00 |
+| 1 | Base, 4 mm wood | Laser or CNC cut | [DXF file](base_4mm.DXF) | ~$12.00 |
+| 1 | Base cover, 4 mm wood | Laser or CNC cut | [DXF file](base_cover_4mm.DXF) | ~$12.00 |
+| 1 | 3D printed parts | About 378 g filament, 8 h 34 min, 6 plates | [search Amazon](https://www.amazon.fr/s?k=filament+PLA+1.75mm+1kg) | $9.44 |
+
+## Motion and electronics
+
+| Qty | Part | Notes | Link | Price |
+|---|---|---|---|---|
+| 5 | Board manufacturing + PCBA | Assembled PCBs | [JLCPCB](https://jlcpcb.com/) | $178.63 |
+| 3 | Creality 42-34 stepper motor | NEMA 17 | [3D Printing USA](https://3dprintingusa.com/products/official-creality-42-34-stepper-motor?country=US) | $59.97 |
+| 3 | Stepper cable | Motor plug to 4-pin XH; check coil pairs | [search Amazon](https://www.amazon.fr/s?k=cable+moteur+pas+a+pas+XH2.54+4+pin+PH2.0+6+pin) | ~$9.00 |
+| 2 | Neodymium disc magnet 20×10 mm | N48 | [supermagnete, 2 pack](https://www.supermagnete.de/eng/disc-magnets-neodymium/disc-magnet-20mm-10mm_S-20-10-N) | 9,50 EUR |
+| about 2 m | Braided fishing line | Low stretch (Dyneema) | [search Amazon](https://www.amazon.fr/s?k=tresse+peche+dyneema) | ~$10.00 |
+| 1 | 12 V power supply, 3 A | Wires into J1 | [search Amazon](https://www.amazon.fr/s?k=alimentation+12V+3A) | ~$12.00 |
+| 1 | USB to serial adapter, 3.3 V | For programming through J5 | [search Amazon](https://www.amazon.fr/s?k=adaptateur+USB+TTL+CP2102+3.3V) | ~$5.00 |
+| 6 | Female jumper wires | J5 to adapter (5 used, 1 spare) | [search Amazon](https://www.amazon.fr/s?k=cable+dupont+femelle+femelle) | ~$3.00 |
+| 1 | Steel ball | Draws in the sand | [search Amazon](https://www.amazon.fr/s?k=bille+acier+10mm) | ~$2.00 |
+| 1 bag | Fine sand | Drawing surface | [search Amazon](https://www.amazon.fr/s?k=sable+fin+blanc+decoratif) | ~$5.00 |
+
+## Hardware
+
+| Qty | Part | Link | Price |
+|---|---|---|---|
+| 12 | M3 × 34 mm screw | [search Amazon](https://www.amazon.fr/s?k=vis+M3x35) | ~$6.00 |
+| 9 | M3 × 15 mm screw | [search Amazon](https://www.amazon.fr/s?k=vis+M3x15) | ~$5.00 |
+
+Links marked *search* open a results page: match the value and size before buying.
+
+## Totals
+
+| Item | Price |
+|---|---|
+| Board manufacturing + PCBA | $178.63 |
+| Everything else | ~$176.40 |
+| **Total** | **~$355.03** |
+
+Prices are line totals in USD for the quantity listed. Prices marked ~ are estimates. Shipping is not included.
 
 pcb schematic
 
