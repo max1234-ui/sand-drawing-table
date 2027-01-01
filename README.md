@@ -21,3 +21,4 @@ Custom pcb x 5 price description:
 
 print cost
 <img width="336" height="259" alt="image" src="https://github.com/user-attachments/assets/a09aad0e-bbda-4934-b08b-05ccd38522cf" />
+<img width="930" height="437" alt="image" src="https://github.com/user-attachments/assets/0cfec5ac-96fa-4001-8727-9096cfab8516" />
