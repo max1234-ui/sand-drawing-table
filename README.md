@@ -29,12 +29,12 @@ The pcb is stored in its custom enclosing as such
 | 5 | Board manufacturing + PCBA | Assembled PCBs | [JLCPCB](https://jlcpcb.com/) | $178.63 |
 | 3 | Creality 42-34 stepper motor | NEMA 17 | [3D Printing USA](https://3dprintingusa.com/products/official-creality-42-34-stepper-motor?country=US) | $59.97 |
 | 3 | Stepper cable | Motor plug to 4-pin XH; check coil pairs | [search Amazon](https://www.amazon.fr/s?k=cable+moteur+pas+a+pas+XH2.54+4+pin+PH2.0+6+pin) | ~$9.00 |
-| 2 | Neodymium disc magnet 20×10 mm | N48 | [supermagnete, 2 pack](https://www.supermagnete.de/eng/disc-magnets-neodymium/disc-magnet-20mm-10mm_S-20-10-N) | 9,50 EUR |
+| 2 | Neodymium disc magnet 20×10 mm | N42 | [supermagnete, 2 pack](https://www.supermagnete.de/eng/disc-magnets-neodymium/disc-magnet-20mm-10mm_S-20-10-N) | 9,50 EUR |
 | about 2 m | Braided fishing line | Low stretch (Dyneema) | [search Amazon](https://www.amazon.fr/s?k=tresse+peche+dyneema) | ~$10.00 |
 | 1 | 12 V power supply, 3 A | Wires into J1 | [search Amazon](https://www.amazon.fr/s?k=alimentation+12V+3A) | ~$12.00 |
 | 1 | USB to serial adapter, 3.3 V | For programming through J5 | [search Amazon](https://www.amazon.fr/s?k=adaptateur+USB+TTL+CP2102+3.3V) | ~$5.00 |
 | 6 | Female jumper wires | J5 to adapter (5 used, 1 spare) | [search Amazon](https://www.amazon.fr/s?k=cable+dupont+femelle+femelle) | ~$3.00 |
-| 1 | Steel ball | Draws in the sand | [search Amazon](https://www.amazon.fr/s?k=bille+acier+10mm) | ~$2.00 |
+| 1 | Steel ball | Draws in the sand | [search Amazon](https://www.amazon.fr/s?k=bille+acier+10mm) | ~$5.00 |
 | 1 bag | Fine sand | Drawing surface | [search Amazon](https://www.amazon.fr/s?k=sable+fin+blanc+decoratif) | ~$5.00 |
 
 ## Hardware
