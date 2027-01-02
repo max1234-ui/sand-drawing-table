@@ -21,9 +21,9 @@ The PCB is stored in its own custom enclosure:
 | Qty | Part | Details | Link | Price |
 |---|---|---|---|---|
 | 1 | PCB | Custom board | [JLCPCB](https://jlcpcb.com/) | See electronics |
-| 1 | Acrylic plate | Ø342 mm, 2 mm thick | [DXF file](dxf%20cut/acrylic/acrylic_plate_2mm.DXF) | ~$15.00 |
-| 1 | Base, 4 mm wood | Laser or CNC cut | [DXF file](dxf%20cut/wood/base_4mm.DXF) | ~$12.00 |
-| 1 | Base cover, 4 mm wood | Laser or CNC cut | [DXF file](dxf%20cut/wood/base_cover_4mm.DXF) | ~$12.00 |
+| 1 | Acrylic plate | Ø342 mm, 2 mm thick | [DXF file](https://github.com/max1234-ui/sand-drawing-table/blob/main/dxf%20cut/acrylic/acrylic%20plate%202mm.DXF) | ~$15.00 |
+| 1 | Base, 4 mm wood | Laser or CNC cut | [DXF file](https://github.com/max1234-ui/sand-drawing-table/blob/main/dxf%20cut/wood/base%204mm.DXF) | ~$12.00 |
+| 1 | Base cover, 4 mm wood | Laser or CNC cut | [DXF file](https://github.com/max1234-ui/sand-drawing-table/blob/main/dxf%20cut/wood/base%20cover%204mm.DXF) | ~$12.00 |
 | 1 | 3D printed parts | About 378 g filament, 8 h 34 min, 6 plates | [search Amazon](https://www.amazon.fr/s?k=filament+PLA+1.75mm+1kg) | $9.44 |
 
 ## Motion and electronics
